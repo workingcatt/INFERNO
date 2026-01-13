@@ -289,7 +289,7 @@ const App: React.FC = () => {
       id: ModalType.WEBTOON, 
       title: 'ORIGINAL SERIES', 
       subtitle: '공식 웹툰 에피소드',
-      imgUrl: 'https://images.unsplash.com/photo-1614728263952-84ea256f9679?q=80&w=2808&auto=format&fit=crop'
+      imgUrl: 'https://itimg.kr/809/site/INFERNO/복사용지.png?_t=1768303453'
     },
     { 
       id: ModalType.MAP, 
