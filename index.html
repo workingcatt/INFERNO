@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>INFERNO - IGNITE PROTOCOL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Noto+Sans+KR:wght@300;400;700&family=Orbitron:wght@400;700;900&family=Teko:wght@300;500;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'primary-orange': '#ff4500',
+              'secondary-orange': '#ff8c00',
+              'neon-blue': '#00f3ff',
+              'bg-dark': '#050505',
+              'glass-panel': 'rgba(15, 15, 15, 0.95)',
+            },
+            fontFamily: {
+              'black-ops': ['"Black Ops One"', 'cursive'],
+              'noto': ['"Noto Sans KR"', 'sans-serif'],
+              'orbitron': ['"Orbitron"', 'sans-serif'],
+              'teko': ['"Teko"', 'sans-serif'],
+            },
+            keyframes: {
+              marquee: {
+                '0%': { transform: 'translateX(100%)' },
+                '100%': { transform: 'translateX(-100%)' },
+              },
+              soundWave: {
+                '0%, 100%': { height: '10%' },
+                '50%': { height: '100%' },
+              },
+              buttonShine: {
+                '0%': { transform: 'translateX(-100%) skewX(-20deg)', opacity: '0' },
+                '10%': { opacity: '0.5' },
+                '100%': { transform: 'translateX(300%) skewX(-20deg)', opacity: '0' },
+              },
+              cyberSlam: {
+                '0%': { opacity: '0', filter: 'blur(20px)', transform: 'scale(3)' },
+                '40%': { opacity: '1', filter: 'blur(0)', transform: 'scale(1)' },
+                '50%': { transform: 'scale(1.1) skewX(-10deg)', color: '#fff' },
+                '60%': { transform: 'scale(0.9) skewX(10deg)', color: '#ff4500' },
+                '70%': { transform: 'scale(1.05)' },
+                '100%': { opacity: '1', transform: 'scale(1)', filter: 'blur(0)' },
+              },
+              sparkRise: {
+                '0%': { transform: 'translateY(0) translateX(0) scale(1)', opacity: '0' },
+                '10%': { opacity: '1' },
+                '50%': { opacity: '0.8', transform: 'translateY(-40px) translateX(-5px) scale(0.8)' },
+                '100%': { transform: 'translateY(-100px) translateX(5px) scale(0)', opacity: '0' },
+              },
+              riseUp: {
+                '0%': { transform: 'translateY(100vh)', opacity: '0' },
+                '20%': { opacity: '0.8' },
+                '100%': { transform: 'translateY(-20vh)', opacity: '0' },
+              },
+              burnText: {
+                 '0%': { opacity: '1', transform: 'scale(1)', textShadow: '0 0 10px #ff4500, 0 0 30px #ff4500', filter: 'blur(0px)' },
+                 '100%': { opacity: '0.9', transform: 'scale(1.02)', textShadow: '0 0 20px #ff4500, 0 0 60px #ff4500, 0 0 100px #ff8c00', filter: 'blur(1px)' }
+              },
+              cinemaFlash: {
+                '0%': { opacity: '0', filter: 'blur(20px) brightness(3)', transform: 'scale(1.1)' },
+                '10%': { opacity: '1', filter: 'blur(10px) brightness(2)', transform: 'scale(1.05)' },
+                '50%': { opacity: '0.8', filter: 'blur(0px) brightness(1)', transform: 'scale(1)' },
+                '55%': { opacity: '0.4', filter: 'brightness(0.5)' },
+                '60%': { opacity: '0.8', filter: 'brightness(1.2)' },
+                '100%': { opacity: '1', filter: 'blur(0) brightness(1)', transform: 'scale(1)' },
+              },
+              chromaticGlitch: {
+                '0%': { textShadow: '2px 0 #ff0000, -2px 0 #00f3ff' },
+                '5%': { textShadow: '2px 0 #ff0000, -2px 0 #00f3ff' },
+                '10%': { textShadow: '-2px 0 #ff0000, 2px 0 #00f3ff', transform: 'translate(2px, 2px)' },
+                '15%': { textShadow: '2px 0 #ff0000, -2px 0 #00f3ff', transform: 'translate(-1px, -1px)' },
+                '20%': { textShadow: '0 0 transparent', transform: 'translate(0, 0)' },
+                '100%': { textShadow: '0 0 transparent', transform: 'translate(0, 0)' },
+              }
+            },
+            animation: {
+              'burn-text': 'burnText 2.5s infinite alternate',
+              'rise-up': 'riseUp 5s linear infinite',
+              'spark-rise': 'sparkRise 3s ease-out infinite',
+              'cinema-flash': 'cinemaFlash 1.5s ease-out forwards',
+              'chromatic-glitch': 'chromaticGlitch 2s infinite',
+              'cyber-slam': 'cyberSlam 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards',
+              'button-shine': 'buttonShine 0.6s ease-out',
+              'sound-wave': 'soundWave 1.2s ease-in-out infinite',
+              'marquee': 'marquee 10s linear infinite',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Hide scrollbar for Chrome, Safari and Opera */
+      .no-scrollbar::-webkit-scrollbar {
+          display: none;
+      }
+      /* Hide scrollbar for IE, Edge and Firefox */
+      .no-scrollbar {
+          -ms-overflow-style: none;  /* IE and Edge */
+          scrollbar-width: none;  /* Firefox */
+      }
+      
+      body {
+        margin: 0;
+        background-color: #000;
+        overflow: hidden; /* Prevent body scrolling, rely on App container */
+        height: 100vh;
+      }
+      #root {
+        height: 100%;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@6.22.3"
+  }
+}
+</script>
+</head>
+  <body class="text-white">
+    <div id="root"></div>
+  </body>
+</html>
