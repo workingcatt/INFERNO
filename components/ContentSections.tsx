@@ -569,6 +569,7 @@ export const CharacterContent: React.FC = () => {
                  </div>
                  {/* Actual Image */}
                  <img 
+                    key={imageUrl}
                     src={imageUrl} 
                     alt={selectedChar.name}
                     className="w-full h-full object-cover relative z-10 transition-transform duration-500"
