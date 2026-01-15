@@ -257,7 +257,7 @@ export const CharacterContent: React.FC = () => {
     // Leader
     { 
       id: 'agn1-01', name: '아이리스', codeName: 'G', role: '제1지부 대장', roleColor: 'text-zinc-100', 
-      faction: 'AGNIRION: 제1지부', stage: 'STAGE 3', emotionId: 1,
+      faction: 'AGNIRION: 제1지부', stage: 'STAGE 2', emotionId: 1,
       description: '제1지부 대장(25세). 고위 계층 출신으로 규율을 중시하는 원칙주의자다. 내향적이며 냉정하고 철저하며 세련된 효율성을 추구한다. 네츄럴.\n\n[외형] 은발 장발, 청금색 눈. 하얀색 기본복장에 검은색 머리띠와 완장.\n[기술] 푸른색 고열의 츠바이핸더(대검) 형성.',
       stats: { strength: 90, agility: 80, syncRate: 92, intelligence: 95 }
     },
